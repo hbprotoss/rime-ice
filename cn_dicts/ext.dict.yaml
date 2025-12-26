@@ -16,7 +16,7 @@
 # - 简化字八股文 https://github.com/rime/rime-essay-simp
 ---
 name: ext
-version: "2025-12-01"
+version: "2025-12-20"
 sort: by_weight
 ...
 # +_+
@@ -311,6 +311,7 @@ sort: by_weight
 阿里绿网	a li lv wang	100
 阿里旅行	a li lv xing	100
 阿里曼	a li man	100
+阿里模式	a li mo shi	100
 阿里纳斯	a li na si	100
 阿里桑那	a li sang na	100
 阿莉森	a li sen	100
@@ -350,6 +351,7 @@ sort: by_weight
 阿鲁卡	a lu ka	100
 阿鲁纳	a lu na	100
 阿鲁纳恰尔邦	a lu na qia er bang	100
+阿鲁群岛	a lu qun dao	100
 阿伦·艾弗森	a lun ai fu sen	100
 阿伦达尔	a lun da er	100
 阿罗汉	a luo han	100
@@ -2952,7 +2954,6 @@ sort: by_weight
 奥克蒙	ao ke meng	100
 奥克明	ao ke ming	100
 奥克斯空调	ao ke si kong tiao	100
-奥克斯空调维修	ao ke si kong tiao wei xiu	100
 奥克斯纳德	ao ke si na de	100
 奥克苏斯河	ao ke su si he	100
 奥克西塔尼大区	ao ke xi ta ni da qu	100
@@ -3033,6 +3034,7 @@ sort: by_weight
 澳门银河度假村	ao men yin he du jia cun	100
 澳门娱乐	ao men yu le	100
 澳门娱乐场	ao men yu le chang	100
+澳门之行	ao men zhi xing	100
 澳门住宿	ao men zhu su	100
 澳门自由行	ao men zi you xing	100
 澳门足球赔率	ao men zu qiu pei lv	100
@@ -3490,6 +3492,7 @@ sort: by_weight
 八不归	ba bu gui	100
 巴布拉族	ba bu la zu	100
 巴不能够	ba bu neng gou	100
+巴布亚岛	ba bu ya dao	100
 巴布亚纽	ba bu ya niu	100
 巴布亚纽几内亚	ba bu ya niu ji nei ya	100
 巴布亚省	ba bu ya sheng	100
@@ -5967,6 +5970,7 @@ sort: by_weight
 巴西央行	ba xi yang hang	100
 巴西银行	ba xi yin hang	100
 巴西战舞	ba xi zhan wu	100
+巴西之行	ba xi zhi xing	100
 拔犀擢象	ba xi zhuo xiang	100
 巴西总统	ba xi zong tong	100
 扒下来	ba xia lai	100
@@ -10622,6 +10626,7 @@ sort: by_weight
 北方小年	bei fang xiao nian	100
 被放行	bei fang xing	100
 北方学校	bei fang xue xiao	100
+北方之行	bei fang zhi xing	100
 北方重工	bei fang zhong gong	100
 北方重镇	bei fang zhong zhen	100
 北非地区	bei fei di qu	100
@@ -10910,7 +10915,6 @@ sort: by_weight
 北京景山学校	bei jing jing shan xue xiao	100
 北京居住证	bei jing ju zhu zheng	100
 北京空调	bei jing kong tiao	100
-北京空调维修	bei jing kong tiao wei xiu	100
 北京会计从业资格	bei jing kuai ji cong ye zi ge	100
 北京快乐	bei jing kuai le	100
 北京老大爷	bei jing lao da ye	100
@@ -11145,8 +11149,8 @@ sort: by_weight
 背骂名	bei ma ming	100
 被骂死了	bei ma si le	100
 被埋藏	bei mai cang	100
-被埋没了	bei mai mei le	100
 被埋没	bei mai mo	100
+被埋没了	bei mai mo le	100
 被埋葬了	bei mai zang le	100
 被埋怨	bei man yuan	100
 被猫踩奶	bei mao cai nai	100
@@ -13531,6 +13535,7 @@ sort: by_weight
 逼真还原	bi zhen huan yuan	100
 鼻针疗法	bi zhen liao fa	100
 避震系统	bi zhen xi tong	100
+毕正明的证明	bi zheng ming de zheng ming	100
 必知必会	bi zhi bi hui	100
 彼之初	bi zhi chu	100
 笔直的	bi zhi de	100
@@ -16523,6 +16528,8 @@ sort: by_weight
 博观约取	bo guan yue qu	100
 波光荡漾	bo guang dang yang	100
 波诡云谲	bo gui yun jue	100
+拨过来	bo guo lai	100
+拨过来了	bo guo lai le	100
 渤海地区	bo hai di qu	100
 渤海湾盆地	bo hai wan pen di	100
 渤海校区	bo hai xiao qu	100
@@ -17845,6 +17852,7 @@ sort: by_weight
 不动窝	bu dong wo	100
 不动窝儿	bu dong wo er	100
 不懂武功	bu dong wu gong	100
+不懂呀	bu dong ya	100
 不懂音乐	bu dong yin yue	100
 不懂这些	bu dong zhe xie	100
 不懂装懂啊	bu dong zhuang dong a	100
@@ -17988,6 +17996,7 @@ sort: by_weight
 不恶化	bu e hua	100
 不恶口	bu e kou	100
 不恶心	bu e xin	100
+不恶心的	bu e xin de	100
 布尔巴基	bu er ba ji	100
 布尔巴基学派	bu er ba ji xue pai	100
 不二家	bu er jia	100
@@ -18774,7 +18783,6 @@ sort: by_weight
 不换肩	bu huan jian	100
 不还口	bu huan kou	100
 不还款	bu huan kuan	100
-不欢乐	bu huan le	100
 补换领行驶证	bu huan ling xing shi zheng	100
 不还你	bu huan ni	100
 不还钱	bu huan qian	100
@@ -21560,6 +21568,7 @@ sort: by_weight
 不务进取	bu wu jin qu	100
 不无可疑	bu wu ke yi	100
 不无可疑之处	bu wu ke yi zhi chu	100
+不务正事	bu wu zheng shi	100
 不舞之鹤	bu wu zhi he	100
 补习班里	bu xi ban li	100
 不喜不悲	bu xi bu bei	100
@@ -21682,6 +21691,7 @@ sort: by_weight
 不想和你在一起	bu xiang he ni zai yi qi	100
 不想和任何人说话	bu xiang he ren he ren shuo hua	100
 不想还	bu xiang huan	100
+不想还了	bu xiang huan le	100
 不想还钱	bu xiang huan qian	100
 不想回学校	bu xiang hui xue xiao	100
 不想混了	bu xiang hun le	100
@@ -22750,7 +22760,9 @@ sort: by_weight
 不怎么了解	bu zen me liao jie	100
 不怎么清楚啊	bu zen me qing chu a	100
 不怎么认识	bu zen me ren shi	100
+不怎么像	bu zen me xiang	100
 不怎么想	bu zen me xiang	100
+不怎么香	bu zen me xiang	100
 不怎么行	bu zen me xing	100
 不怎么样啊	bu zen me yang a	100
 不增反降	bu zeng fan jiang	100
@@ -23208,6 +23220,7 @@ sort: by_weight
 不转不是	bu zhuan bu shi	100
 不转不是中国人	bu zhuan bu shi zhong guo ren	100
 不转换	bu zhuan huan	100
+不转了	bu zhuan le	100
 不专业	bu zhuan ye	100
 不专一	bu zhuan yi	100
 不转阴	bu zhuan yin	100
@@ -23285,6 +23298,7 @@ sort: by_weight
 不阻塞	bu zu se	100
 不足时	bu zu shi	100
 不足为怪了	bu zu wei guai le	100
+不足为喜	bu zu wei xi	100
 补足物	bu zu wu	100
 不足一千	bu zu yi qian	100
 不足与谋	bu zu yu mou	100
@@ -25179,6 +25193,7 @@ sort: by_weight
 参演影视作品	can yan ying shi zuo pin	100
 参演者	can yan zhe	100
 参演作品	can yan zuo pin	100
+残夜将尽	can ye jiang jin	100
 参一脚	can yi jiao	100
 参议院多数党领袖	can yi yuan duo shu dang ling xiu	100
 参议院军事委员会	can yi yuan jun shi wei yuan hui	100
@@ -26346,6 +26361,7 @@ sort: by_weight
 策略性地	ce lve xing de	100
 策略执行	ce lve zhi xing	100
 策马前进	ce ma qian jin	100
+测没测试	ce mei ce shi	100
 侧面角度	ce mian jiao du	100
 侧面体现	ce mian ti xian	100
 侧面袭来	ce mian xi lai	100
@@ -27912,6 +27928,11 @@ sort: by_weight
 蝉噪蛙鸣	chan zao wa ming	100
 缠着不放	chan zhe bu fang	100
 掺着喝	chan zhe he	100
+缠着你	chan zhe ni	100
+缠着你们	chan zhe ni men	100
+缠着他	chan zhe ta	100
+缠着他们	chan zhe ta men	100
+缠着我们	chan zhe wo men	100
 产值规模	chan zhi gui mo	100
 禅宗七祖	chan zong qi zu	100
 馋嘴巴	chan zui ba	100
@@ -28390,6 +28411,7 @@ sort: by_weight
 长春镇	chang chun zhen	100
 长春真人	chang chun zhen ren	100
 长春治疗皮肤病	chang chun zhi liao pi fu bing	100
+长春之行	chang chun zhi xing	100
 长春职业技术学院	chang chun zhi ye ji shu xue yuan	100
 长春中医药大学	chang chun zhong yi yao da xue	100
 长啜大嚼	chang chuo da jiao	100
@@ -30184,6 +30206,7 @@ sort: by_weight
 长沙岳麓山	chang sha yue lu shan	100
 长沙招聘	chang sha zhao pin	100
 长沙镇	chang sha zhen	100
+长沙之行	chang sha zhi xing	100
 长沙中考	chang sha zhong kao	100
 长沙中心	chang sha zhong xin	100
 长沙中院	chang sha zhong yuan	100
@@ -30873,6 +30896,8 @@ sort: by_weight
 长阳镇	chang yang zhen	100
 长野博	chang ye bo	100
 裳夜蛾	chang ye e	100
+长夜将尽	chang ye jiang jin	100
+长夜将至	chang ye jiang zhi	100
 长夜里	chang ye li	100
 常夜灵庙	chang ye ling miao	100
 长夜漫漫无心睡眠	chang ye man man wu xin shui mian	100
@@ -31897,6 +31922,7 @@ sort: by_weight
 朝鲜筝	chao xian zheng	100
 朝鲜政府	chao xian zheng fu	100
 朝鲜政权	chao xian zheng quan	100
+朝鲜之行	chao xian zhi xing	100
 朝鲜中央通讯社	chao xian zhong yang tong xun she	100
 朝鲜中央新闻社	chao xian zhong yang xin wen she	100
 朝鲜字母	chao xian zi mu	100
@@ -32394,8 +32420,10 @@ sort: by_weight
 车型系列	che xing xi lie	100
 车炫承	che xuan cheng	100
 车叶草	che ye cao	100
+彻夜长哭	che ye chang ku	100
 车也多	che ye duo	100
 彻夜进行	che ye jin xing	100
+彻夜痛哭	che ye tong ku	100
 扯一句	che yi ju	100
 车衣裳	che yi shang	100
 车用空调	che yong kong tiao	100
@@ -33321,6 +33349,9 @@ sort: by_weight
 成都高铁乘务学校	cheng du gao tie cheng wu xue xiao	100
 成都高铁学校	cheng du gao tie xue xiao	100
 成都高新	cheng du gao xin	100
+成都高新减灾	cheng du gao xin jian zai	100
+成都高新减灾所	cheng du gao xin jian zai suo	100
+成都高新减灾研究所	cheng du gao xin jian zai yan jiu suo	100
 成都高新区	cheng du gao xin qu	100
 成都高新区管委会	cheng du gao xin qu guan wei hui	100
 成都高新西区	cheng du gao xin xi qu	100
@@ -35268,6 +35299,7 @@ sort: by_weight
 吃得太咸	chi de tai xian	100
 吃得太油腻	chi de tai you ni	100
 吃得停不下来	chi de ting bu xia lai	100
+吃得挺香	chi de ting xiang	100
 吃得下饭	chi de xia fan	100
 吃得也不多	chi de ye bu duo	100
 吃得一干二净	chi de yi gan er jing	100
@@ -43469,7 +43501,6 @@ sort: by_weight
 春来秋去	chun lai qiu qu	100
 春兰杯	chun lan bei	100
 春兰空调	chun lan kong tiao	100
-春兰空调维修	chun lan kong tiao wei xiu	100
 纯蓝仙鹟	chun lan xian weng	100
 春蕾班	chun lei ban	100
 春蕾计划	chun lei ji hua	100
@@ -44879,6 +44910,7 @@ sort: by_weight
 攒尖顶	cuan jian ding	100
 窜进窜出	cuan jin cuan chu	100
 蹿起来了	cuan qi lai le	100
+蹿上蹿下	cuan shang cuan xia	100
 蹿上了	cuan shang le	100
 蹿天猴	cuan tian hou	100
 汆丸子	cuan wan zi	100
@@ -45614,7 +45646,6 @@ sort: by_weight
 打不死你	da bu si ni	100
 打不死我	da bu si wo	100
 打不疼	da bu teng	100
-打不通	da bu tong	100
 打不通啊	da bu tong a	100
 大捕头	da bu tou	100
 打不完	da bu wan	100
@@ -45929,6 +45960,7 @@ sort: by_weight
 打得精彩	da de jing cai	100
 打得久	da de jiu	100
 打得久了	da de jiu le	100
+打的就是精锐	da de jiu shi jing rui	100
 打的就是你	da de jiu shi ni	100
 打得开	da de kai	100
 打得快	da de kuai	100
@@ -46984,8 +47016,6 @@ sort: by_weight
 大金刚轮印	da jin gang lun yin	100
 大金家用中央空调	da jin jia yong zhong yang kong tiao	100
 大金空调	da jin kong tiao	100
-大金空调售后	da jin kong tiao shou hou	100
-大金空调维修	da jin kong tiao wei xiu	100
 大金块	da jin kuai	100
 搭进来	da jin lai	100
 大今良时	da jin liang shi	100
@@ -53988,6 +54018,7 @@ sort: by_weight
 德国银行	de guo yin hang	100
 德国音乐	de guo yin yue	100
 德国赢	de guo ying	100
+德国之行	de guo zhi xing	100
 德国之翼	de guo zhi yi	100
 德国重口味	de guo zhong kou wei	100
 得好报	de hao bao	100
@@ -56767,6 +56798,7 @@ sort: by_weight
 弟瘦兄肥	di shou xiong fei	100
 低收益率	di shou yi lv	100
 低数据	di shu ju	100
+低数据模式	di shu ju mo shi	100
 低刷新	di shua xin	100
 滴水不羼	di shui bu chan	100
 地税部门	di shui bu men	100
@@ -57542,6 +57574,7 @@ sort: by_weight
 地狱奶奶	di yu nai nai	100
 地狱难度	di yu nan du	100
 地狱男爵	di yu nan jue	100
+低语呢喃	di yu ni nan	100
 地狱咆哮	di yu pao xiao	100
 地狱篇	di yu pian	100
 地域品牌	di yu pin pai	100
@@ -59888,6 +59921,7 @@ sort: by_weight
 定期执行	ding qi zhi xing	100
 定期重疾	ding qi zhong ji	100
 定期重疾险	ding qi zhong ji xian	100
+鼎桥手机	ding qiao shou ji	100
 定情日	ding qing ri	100
 定情信物	ding qing xin wu	100
 定情之物	ding qing zhi wu	100
@@ -60930,6 +60964,7 @@ sort: by_weight
 东京新宿	dong jing xin su	100
 动静有常	dong jing you chang	100
 东京战纪	dong jing zhan ji	100
+东京之行	dong jing zhi xing	100
 东京自由行	dong jing zi you xing	100
 冬九九	dong jiu jiu	100
 东九区	dong jiu qu	100
@@ -61631,7 +61666,6 @@ sort: by_weight
 都不错呀	dou bu cuo ya	100
 都不大	dou bu da	100
 都不打	dou bu da	100
-都不带	dou bu dai	100
 都不带动的	dou bu dai dong de	100
 都不得不承认	dou bu de bu cheng ren	100
 都不得罪	dou bu de zui	100
@@ -62053,10 +62087,9 @@ sort: by_weight
 都跌停了	dou die ting le	100
 都懂得	dou dong de	100
 抖动幅度	dou dong fu du	100
-都冻了	dou dong le	100
-都懂了	dou dong le	100
 都懂了吧	dou dong le ba	100
 都懂了吗	dou dong le ma	100
+都懂哦	dou dong o	100
 都冻上	dou dong shang	100
 都冻上了	dou dong shang le	100
 抖动严重	dou dong yan zhong	100
@@ -64068,7 +64101,6 @@ sort: by_weight
 都有罪	dou you zui	100
 都有做	dou you zuo	100
 斗鱼的一姐	dou yu de yi jie	100
-斗鱼绝地求生	dou yu jue di qiu sheng	100
 都与你无关	dou yu ni wu guan	100
 斗鱼年度盛典	dou yu nian du sheng dian	100
 逗与捧	dou yu peng	100
@@ -66880,6 +66912,7 @@ sort: by_weight
 多情的土地	duo qing de tu di	100
 多情多义	duo qing duo yi	100
 夺青鸟	duo qing niao	100
+夺情起复	duo qing qi fu	100
 多清晰	duo qing xi	100
 多情重义	duo qing zhong yi	100
 多情自古空余恨	duo qing zi gu kong yu hen	100
@@ -67329,6 +67362,7 @@ sort: by_weight
 恶毒女	e du nv	100
 恶毒女二	e du nv er	100
 恶毒女配	e du nv pei	100
+恶毒女配角	e du nv pei jue	100
 恶毒女人	e du nv ren	100
 饿肚皮	e du pi	100
 恶毒婆婆	e du po po	100
@@ -71345,6 +71379,7 @@ sort: by_weight
 法国银行	fa guo yin hang	100
 法国音乐	fa guo yin yue	100
 法国殖民地	fa guo zhi min di	100
+法国之行	fa guo zhi xing	100
 法海你	fa hai ni	100
 法海你不懂爱	fa hai ni bu dong ai	100
 发汗了	fa han le	100
@@ -80302,8 +80337,14 @@ sort: by_weight
 赴这个宴	fu zhe ge yan	100
 扶着栏杆	fu zhe lan gan	100
 敷着面膜	fu zhe mian mo	100
+扶着你	fu zhe ni	100
+扶着你的	fu zhe ni de	100
 扶着墙	fu zhe qiang	100
 扶着墙走	fu zhe qiang zou	100
+扶着他	fu zhe ta	100
+扶着他的	fu zhe ta de	100
+扶着我	fu zhe wo	100
+扶着我的	fu zhe wo de	100
 扶着腰	fu zhe yao	100
 扶着走	fu zhe zou	100
 敷着最贵的面膜	fu zhe zui gui de mian mo	100
@@ -85279,8 +85320,6 @@ sort: by_weight
 格力家用空调	ge li jia yong kong tiao	100
 格力家用中央空调	ge li jia yong zhong yang kong tiao	100
 格里杰夫	ge li jie fu	100
-格力空调售后	ge li kong tiao shou hou	100
-格力空调维修	ge li kong tiao wei xiu	100
 隔离了	ge li le	100
 各立门户	ge li men hu	100
 隔离模块	ge li mo kuai	100
@@ -89895,6 +89934,7 @@ sort: by_weight
 古埃及建筑	gu ai ji jian zhu	100
 古巴共产党	gu ba gong chan dang	100
 古巴雪茄	gu ba xue jia	100
+古巴之行	gu ba zhi xing	100
 古柏参天	gu bai can tian	100
 古柏渡	gu bai du	100
 古柏林	gu bai lin	100
@@ -93058,6 +93098,7 @@ sort: by_weight
 广州银行	guang zhou yin hang	100
 广州音乐	guang zhou yin yue	100
 广州仔	guang zhou zai	100
+广州之行	guang zhou zhi xing	100
 广州中考	guang zhou zhong kao	100
 光子服	guang zi fu	100
 光子工作室	guang zi gong zuo shi	100
@@ -93192,6 +93233,7 @@ sort: by_weight
 桂馥兰馨	gui fu lan xin	100
 贵妇犬	gui fu quan	100
 鬼斧神工啊	gui fu shen gong a	100
+跪伏着	gui fu zhe	100
 贵港市港南区	gui gang shi gang nan qu	100
 贵格会	gui ge hui	100
 闺阁须眉	gui ge xu mei	100
@@ -93381,7 +93423,9 @@ sort: by_weight
 规模超大	gui mo chao da	100
 规模持续扩大	gui mo chi xu kuo da	100
 规模持续增长	gui mo chi xu zeng zhang	100
+规模大啊	gui mo da a	100
 规模大了	gui mo da le	100
+规模大吗	gui mo da ma	100
 规模大小	gui mo da xiao	100
 规模大小不一	gui mo da xiao bu yi	100
 规模大增	gui mo da zeng	100
@@ -93506,6 +93550,7 @@ sort: by_weight
 规模相当	gui mo xiang dang	100
 规模相对较小	gui mo xiang dui jiao xiao	100
 规模小	gui mo xiao	100
+规模小啊	gui mo xiao a	100
 规模小了	gui mo xiao le	100
 规模销售	gui mo xiao shou	100
 规模性政策	gui mo xing zheng ce	100
@@ -94152,6 +94197,7 @@ sort: by_weight
 裹得严实	guo de yan shi	100
 郭得友	guo de you	100
 过得有滋有味	guo de you zi you wei	100
+过得越好	guo de yue hao	100
 过得怎么样	guo de zen me yang	100
 过得怎样	guo de zen yang	100
 过得这么快	guo de zhe me kuai	100
@@ -95342,7 +95388,6 @@ sort: by_weight
 果盘先生	guo pan xian sheng	100
 腘旁腱肌	guo pang jian ji	100
 果皮筒	guo pi tong	100
-国片展	guo pian zhan	100
 国聘行动	guo pin xing dong	100
 过平安夜	guo ping an ye	100
 国乒奥运模拟赛	guo ping ao yun mo ni sai	100
@@ -96179,6 +96224,7 @@ sort: by_weight
 还不少	hai bu shao	100
 还不舍得	hai bu she de	100
 还不是很习惯	hai bu shi hen xi guan	100
+还不是人	hai bu shi ren	100
 还不是时候	hai bu shi shi hou	100
 还不是因为你	hai bu shi yin wei ni	100
 还不是这样	hai bu shi zhe yang	100
@@ -96398,7 +96444,6 @@ sort: by_weight
 孩儿不孝	hai er bu xiao	100
 海尔德兰	hai er de lan	100
 海尔地产	hai er di chan	100
-海尔空调维修	hai er kong tiao wei xiu	100
 海尔路	hai er lu	100
 孩儿面	hai er mian	100
 海尔售后服务	hai er shou hou fu wu	100
@@ -96450,6 +96495,9 @@ sort: by_weight
 海格石墩	hai ge shi dun	100
 还搁这	hai ge zhe	100
 还搁这儿	hai ge zhe er	100
+还给你们	hai gei ni men	100
+还给他们	hai gei ta men	100
+还给我们	hai gei wo men	100
 还跟到	hai gen dao	100
 还更不更新	hai geng bu geng xin	100
 还更低	hai geng di	100
@@ -96713,6 +96761,9 @@ sort: by_weight
 还蛮不错的	hai man bu cuo de	100
 还蛮好看	hai man hao kan	100
 还蛮好听的	hai man hao ting de	100
+还蛮像	hai man xiang	100
+还蛮想	hai man xiang	100
+还蛮香	hai man xiang	100
 还满意	hai man yi	100
 还满意吧	hai man yi ba	100
 还满意吗	hai man yi ma	100
@@ -97259,6 +97310,9 @@ sort: by_weight
 还是比较浓	hai shi bi jiao nong	100
 还是比较浓的	hai shi bi jiao nong de	100
 还是别	hai shi bie	100
+还是别搞	hai shi bie gao	100
+还是别来	hai shi bie lai	100
+还是别了	hai shi bie le	100
 还是别去	hai shi bie qu	100
 还是别去了	hai shi bie qu le	100
 还是不错的	hai shi bu cuo de	100
@@ -97268,6 +97322,7 @@ sort: by_weight
 还是不好说	hai shi bu hao shuo	100
 还是不明白	hai shi bu ming bai	100
 还是不努力	hai shi bu nu li	100
+还是不是人	hai shi bu shi ren	100
 还是不算	hai shi bu suan	100
 还是不想	hai shi bu xiang	100
 还是不行啊	hai shi bu xing a	100
@@ -97292,6 +97347,8 @@ sort: by_weight
 还是该	hai shi gai	100
 还是个孩子啊	hai shi ge hai zi a	100
 还是个孩子呀	hai shi ge hai zi ya	100
+还是个人	hai shi ge ren	100
+还是个人吗	hai shi ge ren ma	100
 还是个小孩子	hai shi ge xiao hai zi	100
 还是孩子	hai shi hai zi	100
 还是好朋友	hai shi hao peng you	100
@@ -97404,6 +97461,7 @@ sort: by_weight
 还是想你	hai shi xiang ni	100
 还是想念	hai shi xiang nian	100
 还是向往	hai shi xiang wang	100
+还是想要	hai shi xiang yao	100
 还是小孩子	hai shi xiao hai zi	100
 还是小时候	hai shi xiao shi hou	100
 还是信了	hai shi xin le	100
@@ -97552,8 +97610,10 @@ sort: by_weight
 还挺喜欢	hai ting xi huan	100
 还挺喜欢的	hai ting xi huan de	100
 还挺像	hai ting xiang	100
+还挺香	hai ting xiang	100
 还挺像啊	hai ting xiang a	100
 还挺像的	hai ting xiang de	100
+还挺香的	hai ting xiang de	100
 还挺严	hai ting yan	100
 还挺严的	hai ting yan de	100
 还挺严格	hai ting yan ge	100
@@ -97799,6 +97859,8 @@ sort: by_weight
 还要一碗	hai yao yi wan	100
 还要在一起	hai yao zai yi qi	100
 还要早起	hai yao zao qi	100
+还要怎么样	hai yao zen me yang	100
+还要怎样	hai yao zen yang	100
 还要坐车	hai yao zuo che	100
 海耶斯	hai ye si	100
 海野伊鲁卡	hai ye yi lu ka	100
@@ -98181,12 +98243,19 @@ sort: by_weight
 还真的有	hai zhen de you	100
 还真都	hai zhen dou	100
 还真多	hai zhen duo	100
+还真多啊	hai zhen duo a	100
+还真高	hai zhen gao	100
+还真高啊	hai zhen gao a	100
 还真好	hai zhen hao	100
 还真会	hai zhen hui	100
 还真麻烦	hai zhen ma fan	100
 还真没有	hai zhen mei you	100
 还真没有那么多	hai zhen mei you na me duo	100
 海珍品	hai zhen pin	100
+还真挺像	hai zhen ting xiang	100
+还真挺香	hai zhen ting xiang	100
+还真挺像的	hai zhen ting xiang de	100
+还真挺香的	hai zhen ting xiang de	100
 还真想不到	hai zhen xiang bu dao	100
 还真有点	hai zhen you dian	100
 还真有点儿	hai zhen you dian er	100
@@ -98435,6 +98504,7 @@ sort: by_weight
 汉德词典	han de ci dian	100
 含得更深	han de geng shen	100
 汉得利	han de li	100
+喊得太大声	han de tai da sheng	100
 汉得信息	han de xin xi	100
 汉德字典	han de zi dian	100
 旱地拔葱	han di ba cong	100
@@ -98559,6 +98629,7 @@ sort: by_weight
 韩国运动员	han guo yun dong yuan	100
 韩国战队	han guo zhan dui	100
 韩国制	han guo zhi	100
+韩国之行	han guo zhi xing	100
 韩国自由行	han guo zi you xing	100
 韩海苏潮	han hai su chao	100
 憨憨地	han han de	100
@@ -103949,6 +104020,7 @@ sort: by_weight
 很饿啊	hen e a	100
 很恶毒	hen e du	100
 很饿很饿	hen e hen e	100
+很恶心的	hen e xin de	100
 很恶心人	hen e xin ren	100
 很饿呀	hen e ya	100
 很烦恼	hen fan nao	100
@@ -107072,6 +107144,7 @@ sort: by_weight
 互相不服气	hu xiang bu fu qi	100
 互相不见	hu xiang bu jian	100
 互相扯皮	hu xiang che pi	100
+湖相沉积	hu xiang chen ji	100
 互相成就	hu xiang cheng jiu	100
 互相成长	hu xiang cheng zhang	100
 互相传递	hu xiang chuan di	100
@@ -108168,6 +108241,7 @@ sort: by_weight
 花漾海狮	hua yang hai shi	100
 花样滑	hua yang hua	100
 花样江湖	hua yang jiang hu	100
+花漾少女杀人事件	hua yang shao nv sha ren shi jian	100
 花药瓣	hua yao ban	100
 花耀飞	hua yao fei	100
 花曜日	hua yao ri	100
@@ -108580,6 +108654,7 @@ sort: by_weight
 换壁纸	huan bi zhi	100
 欢忭鼓舞	huan bian gu wu	100
 换便利	huan bian li	100
+换便利啊	huan bian li a	100
 换别人	huan bie ren	100
 患病程度	huan bing cheng du	100
 患病的几率	huan bing de ji lv	100
@@ -108747,12 +108822,15 @@ sort: by_weight
 还给到	huan gei dao	100
 还给你吧	huan gei ni ba	100
 还给你了	huan gei ni le	100
+还给你们	huan gei ni men	100
 还给你钱	huan gei ni qian	100
 还给你准备了	huan gei ni zhun bei le	100
 还给人家	huan gei ren jia	100
+还给他们	huan gei ta men	100
 还给我吧	huan gei wo ba	100
 还给我迟到	huan gei wo chi dao	100
 还给我了	huan gei wo le	100
+还给我们	huan gei wo men	100
 环庚三烯	huan geng san xi	100
 环工系	huan gong xi	100
 环顾场中	huan gu chang zhong	100
@@ -113859,6 +113937,7 @@ sort: by_weight
 极度饥饿	ji du ji e	100
 极度饥渴	ji du ji ke	100
 季度绩效	ji du ji xiao	100
+季度检查	ji du jian cha	100
 季度奖	ji du jiang	100
 季度奖金	ji du jiang jin	100
 基督教传统	ji du jiao chuan tong	100
@@ -119489,7 +119568,6 @@ sort: by_weight
 坚决落实中央	jian jue luo shi zhong yang	100
 坚决维护制度	jian jue wei hu zhi du	100
 建军治军	jian jun zhi jun	100
-简恺乐	jian kai le	100
 监看画面	jian kan hua mian	100
 监看器	jian kan qi	100
 健康长春	jian kang chang chun	100
@@ -121878,8 +121956,10 @@ sort: by_weight
 降薪方案	jiang xin fang an	100
 降心火	jiang xin huo	100
 降薪加盟	jiang xin jia meng	100
+降薪降职	jiang xin jiang zhi	100
 降薪了	jiang xin le	100
 降薪了吗	jiang xin le ma	100
+降薪留职	jiang xin liu zhi	100
 匠心巧运	jiang xin qiao yun	100
 降心下气	jiang xin xia qi	100
 降心相从	jiang xin xiang cong	100
@@ -122239,6 +122319,7 @@ sort: by_weight
 叫得上名字	jiao de shang ming zi	100
 交得少	jiao de shao	100
 交得少了	jiao de shao le	100
+叫得太大声	jiao de tai da sheng	100
 搅得天翻地覆	jiao de tian fan di fu	100
 教得真好	jiao de zhen hao	100
 教得真好啊	jiao de zhen hao a	100
@@ -126909,6 +126990,7 @@ sort: by_weight
 禁止鸣笛	jin zhi ming di	100
 禁制品	jin zhi pin	100
 禁止评论	jin zhi ping lun	100
+禁止前行	jin zhi qian xing	100
 禁止上传	jin zhi shang chuan	100
 禁止说脏话	jin zhi shuo zang hua	100
 禁止随地吐痰	jin zhi sui di tu tan	100
@@ -126983,6 +127065,12 @@ sort: by_weight
 京阿尼	jing a ni	100
 静安荟	jing an hui	100
 靖安王妃	jing an wang fei	100
+竟把你	jing ba ni	100
+竟把你们	jing ba ni men	100
+竟把他	jing ba ta	100
+竟把他们	jing ba ta men	100
+竟把我	jing ba wo	100
+竟把我们	jing ba wo men	100
 精白米	jing bai mi	100
 经板儿	jing ban er	100
 经办行	jing ban hang	100
@@ -131791,6 +131879,7 @@ sort: by_weight
 旧嫌尽释	jiu xian jin shi	100
 九县七区	jiu xian qi qu	100
 就像边笑边掉泪	jiu xiang bian xiao bian diao lei	100
+酒香不怕巷子深	jiu xiang bu pa xiang zi shen	100
 就像擦掉了污垢	jiu xiang ca diao le wu gou	100
 九香虫	jiu xiang chong	100
 就相当	jiu xiang dang	100
@@ -132966,6 +133055,7 @@ sort: by_weight
 举牌牌	ju pai pai	100
 聚朋会友	ju peng hui you	100
 巨脾症	ju pi zheng	100
+聚片双晶	ju pian shuang jing	100
 巨屏电视	ju ping dian shi	100
 剧评人	ju ping ren	100
 举七个例子	ju qi ge li zi	100
@@ -133357,6 +133447,7 @@ sort: by_weight
 举雨伞	ju yu san	100
 鞠育之恩	ju yu zhi en	100
 锔元素	ju yuan su	100
+枸橼酸盐	ju yuan suan yan	100
 居云岫	ju yun xiu	100
 聚在了一起	ju zai le yi qi	100
 聚在团圆局	ju zai tuan yuan ju	100
@@ -133853,15 +133944,6 @@ sort: by_weight
 绝地逆袭	jue di ni xi	100
 绝地逆转	jue di ni zhuan	100
 绝地枪王	jue di qiang wang	100
-掘地求升	jue di qiu sheng	100
-掘地求生	jue di qiu sheng	100
-绝地求生	jue di qiu sheng	100
-绝地求生比赛	jue di qiu sheng bi sai	100
-绝地求生吃鸡	jue di qiu sheng chi ji	100
-绝地求生端游	jue di qiu sheng duan you	100
-绝地求生分部	jue di qiu sheng fen bu	100
-绝地求生辅助	jue di qiu sheng fu zhu	100
-绝地求生国服	jue di qiu sheng guo fu	100
 绝地求生里	jue di qiu sheng li	100
 绝地求生中	jue di qiu sheng zhong	100
 掘地三尺	jue di san chi	100
@@ -134803,6 +134885,7 @@ sort: by_weight
 卡式炉	ka shi lu	100
 卡式录音带	ka shi lu yin dai	100
 喀什米尔	ka shi mi er	100
+卡式双晶	ka shi shuang jing	100
 卡什坦	ka shi tan	100
 卡斯翠	ka si cui	100
 卡死的问题	ka si de wen ti	100
@@ -138572,6 +138655,7 @@ sort: by_weight
 克拉克想象力服务社会奖	ke la ke xiang xiang li fu wu she hui jiang	100
 科拉罗夫	ke la luo fu	100
 克拉玛依校区	ke la ma yi xiao qu	100
+可拉米洛	ke la mi luo	100
 克拉姆	ke la mu	100
 珂拉琪	ke la qi	100
 克拉斯诺达尔	ke la si nuo da er	100
@@ -141015,6 +141099,7 @@ sort: by_weight
 哭得上气不接下气	ku de shang qi bu jie xia qi	100
 哭得死去活来	ku de si qu huo lai	100
 哭得撕心裂肺	ku de si xin lie fei	100
+哭得太大声	ku de tai da sheng	100
 哭得稀里哗啦	ku de xi li hua la	100
 哭得像个孩子	ku de xiang ge hai zi	100
 哭得像个泪人	ku de xiang ge lei ren	100
@@ -141379,6 +141464,7 @@ sort: by_weight
 跨省报考	kua sheng bao kao	100
 跨省出行	kua sheng chu xing	100
 跨省贩毒	kua sheng fan du	100
+跨省访问	kua sheng fang wen	100
 跨省份	kua sheng fen	100
 跨省跟团游	kua sheng gen tuan you	100
 跨省公交	kua sheng gong jiao	100
@@ -145361,7 +145447,6 @@ sort: by_weight
 乐平统	le ping tong	100
 乐平镇	le ping zhen	100
 乐平中学	le ping zhong xue	100
-乐起来	le qi lai	100
 乐卿灵	le qing ling	100
 乐趣多	le qu duo	100
 乐趣多多	le qu duo duo	100
@@ -145940,6 +146025,7 @@ sort: by_weight
 雷阵雪	lei zhen xue	100
 雷志成	lei zhi cheng	100
 雷之国	lei zhi guo	100
+类质同象	lei zhi tong xiang	100
 雷州话	lei zhou hua	100
 勒住脖子	lei zhu bo zi	100
 勒住缰绳	lei zhu jiang sheng	100
@@ -149028,6 +149114,7 @@ sort: by_weight
 连州地下河	lian zhou di xia he	100
 廉州府	lian zhou fu	100
 连州跨郡	lian zhou kua jun	100
+连轴转地工作	lian zhou zhuan de gong zuo	100
 连珠灯	lian zhu deng	100
 联珠合璧	lian zhu he bi	100
 连珠合璧	lian zhu he bi	100
@@ -153960,7 +154047,6 @@ sort: by_weight
 六四四五年	liu si si wu nian	100
 六四四一	liu si si yi	100
 六四四一年	liu si si yi nian	100
-刘思伟	liu si wei	100
 刘思维	liu si wei	100
 六四五八	liu si wu ba	100
 六四五八年	liu si wu ba nian	100
@@ -154981,6 +155067,7 @@ sort: by_weight
 柳阵花营	liu zhen hua ying	100
 柳正关	liu zheng guan	100
 六证三媒	liu zheng san mei	100
+留职降薪	liu zhi jiang xin	100
 刘志勤	liu zhi qin	100
 刘志升	liu zhi sheng	100
 刘志威	liu zhi wei	100
@@ -156243,6 +156330,7 @@ sort: by_weight
 伦敦交响乐团	lun dun jiao xiang yue tuan	100
 伦敦市长	lun dun shi zhang	100
 伦敦陷落	lun dun xian luo	100
+伦敦之行	lun dun zhi xing	100
 论发型的重要性	lun fa xing de zhong yao xing	100
 论疯狂	lun feng kuang	100
 轮辐式称重传感器	lun fu shi cheng zhong chuan gan qi	100
@@ -158180,8 +158268,8 @@ sort: by_weight
 马车行	ma che hang	100
 马车赛	ma che sai	100
 马车时代	ma che shi dai	100
-马齿徒长	ma chi tu chang	100
 马齿徒增	ma chi tu zeng	100
+马齿徒长	ma chi tu zhang	100
 马重阳	ma chong yang	100
 骂出来	ma chu lai	100
 马刺名宿	ma ci ming su	100
@@ -158433,6 +158521,7 @@ sort: by_weight
 骂了一顿	ma le yi dun	100
 骂了一句	ma le yi ju	100
 骂了一通	ma le yi tong	100
+玛丽埃尔都知道	ma li ai er dou zhi dao	100
 马里安纳海沟	ma li an na hai gou	100
 马里昂	ma li ang	100
 马里奥系列	ma li ao xi lie	100
@@ -160213,6 +160302,7 @@ sort: by_weight
 慢慢顶入	man man ding ru	100
 慢慢懂得	man man dong de	100
 慢慢懂了	man man dong le	100
+满满都是	man man dou shi	100
 满满都是爱	man man dou shi ai	100
 满满都是回忆	man man dou shi hui yi	100
 满满都是你	man man dou shi ni	100
@@ -160347,7 +160437,6 @@ sort: by_weight
 漫天遍地	man tian bian di	100
 漫天彻地	man tian che di	100
 漫天大谎	man tian da huang	100
-漫天的	man tian de	100
 满天的星光	man tian de xing guang	100
 满天的星光下做梦的少年	man tian de xing guang xia zuo meng de shao nian	100
 满天的星星	man tian de xing xing	100
@@ -161034,6 +161123,8 @@ sort: by_weight
 冒着小雨	mao zhe xiao yu	100
 冒着严寒	mao zhe yan han	100
 猫着腰	mao zhe yao	100
+铆着一股劲	mao zhe yi gu jin	100
+铆着一股劲儿	mao zhe yi gu jin er	100
 冒着雨	mao zhe yu	100
 毛振华	mao zhen hua	100
 毛针千本	mao zhen qian ben	100
@@ -161630,8 +161721,6 @@ sort: by_weight
 没抵抗	mei di kang	100
 没抵抗力	mei di kang li	100
 美的空调	mei di kong tiao	100
-美的空调售后	mei di kong tiao shou hou	100
-美的空调维修	mei di kong tiao wei xiu	100
 没地里	mei di li	100
 昧地瞒天	mei di man tian	100
 美的美居	mei di mei ju	100
@@ -161640,6 +161729,7 @@ sort: by_weight
 没地铁	mei di tie	100
 没地位	mei di wei	100
 没底线	mei di xian	100
+没底线啊	mei di xian a	100
 梅地亚中心	mei di ya zhong xin	100
 美迪智	mei di zhi	100
 美的中央空调	mei di zhong yang kong tiao	100
@@ -161855,6 +161945,7 @@ sort: by_weight
 没发现有你	mei fa xian you ni	100
 没法享受	mei fa xiang shou	100
 没法想象	mei fa xiang xiang	100
+没法消化	mei fa xiao hua	100
 没法修	mei fa xiu	100
 没法修改	mei fa xiu gai	100
 没法选	mei fa xuan	100
@@ -161963,10 +162054,13 @@ sort: by_weight
 没赶集	mei gan ji	100
 没干劲	mei gan jin	100
 没干净	mei gan jing	100
+没感觉啊	mei gan jue a	100
 没感觉到	mei gan jue dao	100
 没敢看	mei gan kan	100
 没干吗啊	mei gan ma a	100
 没干嘛啊	mei gan ma a	100
+没感冒	mei gan mao	100
+没感冒啊	mei gan mao a	100
 没干没净	mei gan mei jing	100
 没感情	mei gan qing	100
 没感情经验	mei gan qing jing yan	100
@@ -161996,6 +162090,7 @@ sort: by_weight
 没搞清	mei gao qing	100
 没搞清楚	mei gao qing chu	100
 没告诉	mei gao su	100
+没告诉过	mei gao su guo	100
 没搞头	mei gao tou	100
 眉高眼低	mei gao yan di	100
 没割包皮	mei ge bao pi	100
@@ -162831,6 +162926,8 @@ sort: by_weight
 没客气	mei ke qi	100
 每刻神奇	mei ke shen qi	100
 梅肯斯姆	mei ken si mu	100
+没空帮	mei kong bang	100
+没空帮忙	mei kong bang mang	100
 没空搭理	mei kong da li	100
 没空管	mei kong guan	100
 没空间	mei kong jian	100
@@ -162961,11 +163058,13 @@ sort: by_weight
 没离开	mei li kai	100
 没离开过	mei li kai guo	100
 没力量	mei li liang	100
+没礼貌了	mei li mao le	100
 没里没外	mei li mei wai	100
 魅力喵	mei li miao	100
 没理你	mei li ni	100
 没理你们	mei li ni men	100
 魅力女友	mei li nv you	100
+没力气了	mei li qi le	100
 没利润	mei li run	100
 梅利莎	mei li sha	100
 梅里斯区	mei li si qu	100
@@ -163369,6 +163468,7 @@ sort: by_weight
 没弄明白	mei nong ming bai	100
 美浓镇	mei nong zhen	100
 没努力	mei nu li	100
+没暖气啊	mei nuan qi a	100
 美女榜	mei nv bang	100
 美女遍地	mei nv bian di	100
 美女车模	mei nv che mo	100
@@ -163541,6 +163641,7 @@ sort: by_weight
 没轻重	mei qing zhong	100
 美秋里	mei qiu li	100
 煤球王	mei qiu wang	100
+没去啊	mei qu a	100
 没区别	mei qu bie	100
 没区别吧	mei qu bie ba	100
 没区别呀	mei qu bie ya	100
@@ -164408,6 +164509,7 @@ sort: by_weight
 没说错	mei shuo cuo	100
 没说的话	mei shuo de hua	100
 没说对	mei shuo dui	100
+没说过吗	mei shuo guo ma	100
 没说谎	mei shuo huang	100
 没说几句	mei shuo ji ju	100
 没说几句话	mei shuo ji ju hua	100
@@ -165052,7 +165154,6 @@ sort: by_weight
 美颜模式	mei yan mo shi	100
 没延期	mei yan qi	100
 眉眼如画	mei yan ru hua	100
-没眼色	mei yan se	100
 美颜盛世	mei yan sheng shi	100
 没眼缘	mei yan yuan	100
 没验证码	mei yan zheng ma	100
@@ -165286,6 +165387,7 @@ sort: by_weight
 没有底气的	mei you di qi de	100
 没有地铁	mei you di tie	100
 没有底线	mei you di xian	100
+没有底线啊	mei you di xian a	100
 没有地震	mei you di zhen	100
 没有电了	mei you dian le	100
 没有电影	mei you dian ying	100
@@ -165928,6 +166030,7 @@ sort: by_weight
 没有仪式感	mei you yi shi gan	100
 没有艺术追求	mei you yi shu zhui qiu	100
 没有一丝的愧疚	mei you yi si de kui jiu	100
+没有一丝丝	mei you yi si si	100
 没有意外	mei you yi wai	100
 没有意外的	mei you yi wai de	100
 没有意外的话	mei you yi wai de hua	100
@@ -166541,7 +166644,6 @@ sort: by_weight
 蒙多觉得你是个	meng duo jue de ni shi ge	100
 蒙多医生	meng duo yi sheng	100
 蒙恩感德	meng en gan de	100
-孟烦了	meng fan le	100
 萌翻了	meng fan le	100
 梦飞船	meng fei chuan	100
 蒙菲尔斯	meng fei er si	100
@@ -167618,6 +167720,7 @@ sort: by_weight
 勉强能用	mian qiang neng yong	100
 勉强也	mian qiang ye	100
 勉强用上	mian qiang yong shang	100
+面青唇白	mian qing chun bai	100
 免去职务	mian qu zhi wu	100
 面如白蜡	mian ru bai la	100
 面如白纸	mian ru bai zhi	100
@@ -170502,8 +170605,6 @@ sort: by_weight
 摩托船	mo tuo chuan	100
 摩托罗拉系统	mo tuo luo la xi tong	100
 摩托伊	mo tuo yi	100
-抹完了	mo wan le	100
-摸完了	mo wan le	100
 魔王的凯旋之旅	mo wang de kai xuan zhi lv	100
 莫忘国耻	mo wang guo chi	100
 魔王降临	mo wang jiang lin	100
@@ -171335,6 +171436,7 @@ sort: by_weight
 目前的进度	mu qian de jin du	100
 目前的情况来看	mu qian de qing kuang lai kan	100
 目前的形势	mu qian de xing shi	100
+目前的样式	mu qian de yang shi	100
 目前的状况	mu qian de zhuang kuang	100
 目前的状态	mu qian de zhuang tai	100
 目前的走势	mu qian de zou shi	100
@@ -172317,6 +172419,7 @@ sort: by_weight
 那么一点人	na me yi dian ren	100
 那么一定是	na me yi ding shi	100
 那么一个	na me yi ge	100
+那么一丝丝	na me yi si si	100
 那么一天	na me yi tian	100
 那么优秀	na me you xiu	100
 那么雨滴	na me yu di	100
@@ -173523,12 +173626,14 @@ sort: by_weight
 南方医科大	nan fang yi ke da	100
 南方有乔木	nan fang you qiao mu	100
 南方之地	nan fang zhi di	100
+南方之行	nan fang zhi xing	100
 南非地区	nan fei di qu	100
 南非各国	nan fei ge guo	100
 南飞过冬	nan fei guo dong	100
 南非国家	nan fei guo jia	100
 南非佣兵团	nan fei yong bing tuan	100
 南非语	nan fei yu	100
+南非之行	nan fei zhi xing	100
 男粉红	nan fen hong	100
 南风不竞	nan feng bu jing	100
 南风歌	nan feng ge	100
@@ -176421,6 +176526,8 @@ sort: by_weight
 你还是不是男人	ni hai shi bu shi nan ren	100
 你还是单身	ni hai shi dan shen	100
 你还是个孩子	ni hai shi ge hai zi	100
+你还是个人	ni hai shi ge ren	100
+你还是个人吗	ni hai shi ge ren ma	100
 你还是回去吧	ni hai shi hui qu ba	100
 你还是老样子	ni hai shi lao yang zi	100
 你还是离开吧	ni hai shi li kai ba	100
@@ -177425,6 +177532,7 @@ sort: by_weight
 你奈我何	ni nai wo he	100
 你难道	ni nan dao	100
 你男的女的	ni nan de nv de	100
+呢喃低语	ni nan di yu	100
 你男人	ni nan ren	100
 呢喃声	ni nan sheng	100
 呢喃自语	ni nan zi yu	100
@@ -180056,6 +180164,8 @@ sort: by_weight
 柠檬绿的	ning meng lv de	100
 柠檬片	ning meng pian	100
 柠檬水	ning meng shui	100
+柠檬酸铋	ning meng suan bi	100
+柠檬酸亚铁	ning meng suan ya tie	100
 宁鸣而死	ning ming er si	100
 宁姆格福	ning mu ge fu	100
 甯戚饭牛	ning qi fan niu	100
@@ -180304,6 +180414,7 @@ sort: by_weight
 纽约往事	niu yue wang shi	100
 纽约邮报	niu yue you bao	100
 纽约芝士蛋糕甜筒	niu yue zhi shi dan gao tian tong	100
+纽约之行	niu yue zhi xing	100
 纽约州长	niu yue zhou zhang	100
 纽约州州长	niu yue zhou zhou zhang	100
 牛杂症	niu za zheng	100
@@ -181743,7 +181854,6 @@ sort: by_weight
 怕你热	pa ni re	100
 怕你找不着	pa ni zhao bu zhao	100
 啪啪地	pa pa de	100
-趴趴歌词秀	pa pa ge ci xiu	100
 啪啪啪啪	pa pa pa pa	100
 趴趴熊	pa pa xiong	100
 爬起来了	pa qi lai le	100
@@ -183343,6 +183453,7 @@ sort: by_weight
 碰都不能碰的	peng dou bu neng peng de	100
 碰都不能碰的话题	peng dou bu neng peng de hua ti	100
 碰都不碰	peng dou bu peng	100
+碰都没碰	peng dou mei peng	100
 朋恶相济	peng e xiang ji	100
 捧腹绝倒	peng fu jue dao	100
 篷盖布	peng gai bu	100
@@ -185236,9 +185347,12 @@ sort: by_weight
 平面雕刻	ping mian diao ke	100
 平面段	ping mian duan	100
 平面几何学	ping mian ji he xue	100
+平面力偶系	ping mian li ou xi	100
+平面密铺	ping mian mi pu	100
 平面模特儿	ping mian mo te er	100
 平面模特兼职	ping mian mo te jian zhi	100
 平面视觉	ping mian shi jue	100
+平面镶嵌	ping mian xiang qian	100
 平面艺术	ping mian yi shu	100
 平面子	ping mian zi	100
 平民学校	ping min xue xiao	100
@@ -193756,14 +193870,12 @@ sort: by_weight
 青春的校园	qing chun de xiao yuan	100
 清纯的长相	qing chun de zhang xiang	100
 青春的朝气	qing chun de zhao qi	100
-青春豆	qing chun dou	100
 青春风暴	qing chun feng bao	100
 青春赋	qing chun fu	100
 青春焕发	qing chun huan fa	100
 青春集结号	qing chun ji jie hao	100
 青春纪念册	qing chun ji nian ce	100
 青春进行时	qing chun jin xing shi	100
-青春警事	qing chun jing shi	100
 青春流行	qing chun liu xing	100
 青春落幕	qing chun luo mu	100
 青春旅社	qing chun lv she	100
@@ -196666,6 +196778,8 @@ sort: by_weight
 取消勾选	qu xiao gou xuan	100
 取消降级	qu xiao jiang ji	100
 取消禁令	qu xiao jin ling	100
+取消就行	qu xiao jiu xing	100
+取消就行了	qu xiao jiu xing le	100
 取消拉黑	qu xiao la hei	100
 取消了吧	qu xiao le ba	100
 取消落户限制	qu xiao luo hu xian zhi	100
@@ -197392,6 +197506,8 @@ sort: by_weight
 全媒体宣传	quan mei ti xuan chuan	100
 全没写	quan mei xie	100
 全美音乐奖	quan mei yin yue jiang	100
+全没有	quan mei you	100
+全没有了	quan mei you le	100
 全面包裹	quan mian bao guo	100
 全面包围	quan mian bao wei	100
 全面测评	quan mian ce ping	100
@@ -198956,9 +199072,14 @@ sort: by_weight
 饶雪漫	rao xue man	100
 绕一圈	rao yi quan	100
 绕月飞行	rao yue fei xing	100
+绕着你们	rao zhe ni men	100
 绕着你走	rao zhe ni zou	100
 绕着圈	rao zhe quan	100
+绕着他	rao zhe ta	100
+绕着他们	rao zhe ta men	100
 绕着弯	rao zhe wan	100
+绕着我	rao zhe wo	100
+绕着我们	rao zhe wo men	100
 绕着走	rao zhe zou	100
 绕组温度	rao zu wen du	100
 热爱程度	re ai cheng du	100
@@ -201352,6 +201473,7 @@ sort: by_weight
 日格本	ri ge ben	100
 日拱一卒	ri gong yi zu	100
 日拱一卒无有尽	ri gong yi zu wu you jin	100
+日掛中天	ri gua zhong tian	100
 日光不明	ri guang bu ming	100
 日光节约时	ri guang jie yue shi	100
 日光曚昽	ri guang meng long	100
@@ -201790,7 +201912,6 @@ sort: by_weight
 容花貌月	rong hua mao yue	100
 融化速度	rong hua su du	100
 熔化温度	rong hua wen du	100
-融汇贯通	rong hui guan tong	100
 荣获冠军	rong huo guan jun	100
 荣获省级	rong huo sheng ji	100
 容积率低	rong ji lv di	100
@@ -202684,6 +202805,7 @@ sort: by_weight
 入口页	ru kou ye	100
 茹苦含辛	ru ku han xin	100
 如会计	ru kuai ji	100
+乳矿物盐	ru kuang wu yan	100
 如来藏	ru lai zang	100
 如浪花	ru lang hua	100
 如狼牧羊	ru lang mu yang	100
@@ -203550,6 +203672,7 @@ sort: by_weight
 赛马系列	sai ma xi lie	100
 赛弥尔	sai mi er	100
 塞纳留斯	sai na liu si	100
+塞你嘴里	sai ni zui li	100
 赛年皮肤	sai nian pi fu	100
 赛跑选手	sai pao xuan shou	100
 赛跑员	sai pao yuan	100
@@ -203596,6 +203719,8 @@ sort: by_weight
 塞着东西	sai zhe dong xi	100
 塞着耳机	sai zhe er ji	100
 赛猪公	sai zhu gong	100
+塞嘴里	sai zui li	100
+塞嘴里面	sai zui li mian	100
 三阿姨	san a yi	100
 三爱富	san ai fu	100
 三暗刻	san an ke	100
@@ -204490,7 +204615,6 @@ sort: by_weight
 三角套汇	san jiao tao hui	100
 三角仪	san jiao yi	100
 三角翼龙	san jiao yi long	100
-三校一院	san jiao yi yuan	100
 三角柱	san jiao zhu	100
 三角柱体	san jiao zhu ti	100
 三角锥	san jiao zhui	100
@@ -204825,7 +204949,6 @@ sort: by_weight
 三〇九一	san ling jiu yi	100
 三〇九一年	san ling jiu yi nian	100
 三菱空调	san ling kong tiao	100
-三菱空调维修	san ling kong tiao wei xiu	100
 三〇〇八	san ling ling ba	100
 三〇〇八年	san ling ling ba nian	100
 三〇〇二	san ling ling er	100
@@ -206462,6 +206585,7 @@ sort: by_weight
 三校区	san xiao qu	100
 三校生高考	san xiao sheng gao kao	100
 三小时内	san xiao shi nei	100
+三校一院	san xiao yi yuan	100
 三邪关	san xie guan	100
 三斜晶系	san xie jing xi	100
 散心解闷	san xin jie men	100
@@ -206474,7 +206598,7 @@ sort: by_weight
 伞形科	san xing ke	100
 三星空调	san xing kong tiao	100
 三星瑞雯	san xing rui wen	100
-三省三校	san xing san jiao	100
+三省三校	san xing san xiao	100
 三省四市	san xing si shi	100
 三星五费	san xing wu fei	100
 三型五化	san xing wu hua	100
@@ -207670,6 +207794,9 @@ sort: by_weight
 傻傻地爱	sha sha de ai	100
 傻傻地等	sha sha de deng	100
 傻傻地等待	sha sha de deng dai	100
+傻傻地分不清	sha sha de fen bu qing	100
+傻傻地分不清楚	sha sha de fen bu qing chu	100
+傻傻地坚持	sha sha de jian chi	100
 傻傻地看	sha sha de kan	100
 傻傻地笑了	sha sha de xiao le	100
 啥啥啥	sha sha sha	100
@@ -208538,8 +208665,8 @@ sort: by_weight
 陕西高校	shan xi gao xiao	100
 陕西观察	shan xi guan cha	100
 陕西关中地区	shan xi guan zhong di qu	100
-山西快乐十分	shan xi kuai le shi fen	100
-陕西快乐十分	shan xi kuai le shi fen	100
+山西历史	shan xi li shi	100
+陕西历史	shan xi li shi	100
 山西全省	shan xi quan sheng	100
 山西人事	shan xi ren shi	100
 陕西省安康市	shan xi sheng an kang shi	100
@@ -213831,6 +213958,7 @@ sort: by_weight
 审美差	shen mei cha	100
 审美高度	shen mei gao du	100
 审美格调	shen mei ge diao	100
+审美降级	shen mei jiang ji	100
 审美角度	shen mei jiao du	100
 审美快感	shen mei kuai gan	100
 沈美人	shen mei ren	100
@@ -214658,6 +214786,7 @@ sort: by_weight
 深圳音乐	shen zhen yin yue	100
 深圳音乐厅	shen zhen yin yue ting	100
 深圳娱乐	shen zhen yu le	100
+深圳之行	shen zhen zhi xing	100
 深圳职业技术	shen zhen zhi ye ji shu	100
 深圳职业技术大学	shen zhen zhi ye ji shu da xue	100
 深圳中行	shen zhen zhong hang	100
@@ -216122,6 +216251,7 @@ sort: by_weight
 省流版	sheng liu ban	100
 省流量	sheng liu liang	100
 生六胎	sheng liu tai	100
+省流侠	sheng liu xia	100
 升龙道	sheng long dao	100
 生萝卜	sheng luo bo	100
 胜率榜	sheng lv bang	100
@@ -216137,6 +216267,7 @@ sort: by_weight
 胜率最高	sheng lv zui gao	100
 省略到	sheng lve dao	100
 省略掉	sheng lve diao	100
+省略吗	sheng lve ma	100
 省麻烦	sheng ma fan	100
 圣马利诺	sheng ma li nuo	100
 圣马洛	sheng ma luo	100
@@ -220246,6 +220377,7 @@ sort: by_weight
 试了才知道	shi le cai zhi dao	100
 失了宠	shi le chong	100
 失了分寸	shi le fen cun	100
+适乐肤	shi le fu	100
 试了各种	shi le ge zhong	100
 试了各种办法	shi le ge zhong ban fa	100
 试了好几次	shi le hao ji ci	100
@@ -222257,7 +222389,6 @@ sort: by_weight
 是一场屠杀	shi yi chang tu sha	100
 十一出行	shi yi chu xing	100
 适宜出行	shi yi chu xing	100
-是一次	shi yi ci	100
 十一大	shi yi da	100
 十一当天	shi yi dang tian	100
 适宜的湿度	shi yi de shi du	100
@@ -224659,6 +224790,7 @@ sort: by_weight
 受这个气	shou zhe ge qi	100
 熟着呢	shou zhe ne	100
 守着你	shou zhe ni	100
+受着伤	shou zhe shang	100
 寿者相	shou zhe xiang	100
 受这种气	shou zhe zhong qi	100
 受这种辱	shou zhe zhong ru	100
@@ -226642,6 +226774,7 @@ sort: by_weight
 睡得踏实	shui de ta shi	100
 睡得太多	shui de tai duo	100
 睡得太晚	shui de tai wan	100
+睡得挺香	shui de ting xiang	100
 睡的香	shui de xiang	100
 睡得香甜	shui de xiang tian	100
 水的硬度	shui de ying du	100
@@ -227846,6 +227979,7 @@ sort: by_weight
 说的是人话吗	shuo de shi ren hua ma	100
 说的是正事	shuo de shi zheng shi	100
 说得算	shuo de suan	100
+说得太大声	shuo de tai da sheng	100
 说得太对了	shuo de tai dui le	100
 说得太多	shuo de tai duo	100
 说得太鸡巴	shuo de tai ji ba	100
@@ -232273,8 +232407,6 @@ sort: by_weight
 送上了祝福	song shang le zhu fu	100
 送上门来	song shang men lai	100
 送上太空	song shang tai kong	100
-怂什么	song shen me	100
-送什么	song shen me	100
 送什么给女朋友	song shen me gei nv peng you	100
 送什么好	song shen me hao	100
 送什么礼	song shen me li	100
@@ -233654,18 +233786,6 @@ sort: by_weight
 随时可以	sui shi ke yi	100
 随时联系	sui shi lian xi	100
 随时生变	sui shi sheng bian	100
-随时随地办公	sui shi sui di ban gong	100
-随时随地查看	sui shi sui di cha kan	100
-随时随地查询	sui shi sui di cha xun	100
-随时随地都能玩	sui shi sui di dou neng wan	100
-随时随地访问	sui shi sui di fang wen	100
-随时随地关注	sui shi sui di guan zhu	100
-随时随地上网	sui shi sui di shang wang	100
-随时随地玩	sui shi sui di wan	100
-随时随地想看就看	sui shi sui di xiang kan jiu kan	100
-随时随地学习	sui shi sui di xue xi	100
-随时随地移动	sui shi sui di yi dong	100
-随时随地阅读	sui shi sui di yue du	100
 随时调节	sui shi tiao jie	100
 燧石行动	sui shi xing dong	100
 随时制宜	sui shi zhi yi	100
@@ -235036,6 +235156,7 @@ sort: by_weight
 他乡遇故	ta xiang yu gu	100
 他小时候	ta xiao shi hou	100
 他消失了	ta xiao shi le	100
+她行走于黑暗中	ta xing zou yu hei an zhong	100
 踏雪泥	ta xue ni	100
 踏雪寻龙	ta xue xun long	100
 嗒焉若丧	ta yan ruo sang	100
@@ -237167,6 +237288,7 @@ sort: by_weight
 唐朝公主	tang chao gong zhu	100
 唐朝官员	tang chao guan yuan	100
 唐朝贵公子	tang chao gui gong zi	100
+唐朝诡事录之长安	tang chao gui shi lu zhi chang an	100
 唐朝豪放女	tang chao hao fang nv	100
 唐朝好男人	tang chao hao nan ren	100
 唐朝好男人第二部	tang chao hao nan ren di er bu	100
@@ -238924,6 +239046,7 @@ sort: by_weight
 体面的	ti mian de	100
 体面地分手	ti mian de fen shou	100
 体面的分手	ti mian de fen shou	100
+体面地告别	ti mian de gao bie	100
 体面地离开	ti mian de li kai	100
 体面起来	ti mian qi lai	100
 提名道姓	ti ming dao xing	100
@@ -241846,6 +241969,7 @@ sort: by_weight
 调整过程中	tiao zheng guo cheng zhong	100
 调整过后	tiao zheng guo hou	100
 调整好后	tiao zheng hao hou	100
+调整好了	tiao zheng hao le	100
 调整好情绪	tiao zheng hao qing xu	100
 调整好心情	tiao zheng hao xin qing	100
 调整好状态	tiao zheng hao zhuang tai	100
@@ -241886,6 +242010,8 @@ sort: by_weight
 调整课程	tiao zheng ke cheng	100
 调整空间	tiao zheng kong jian	100
 调整库存	tiao zheng ku cun	100
+调整了下	tiao zheng le xia	100
+调整了一下	tiao zheng le yi xia	100
 调整利率	tiao zheng li lv	100
 调整亮度	tiao zheng liang du	100
 调整列车运行图	tiao zheng lie che yun xing tu	100
@@ -242927,6 +243053,8 @@ sort: by_weight
 挺下去	ting xia qu	100
 挺吓人	ting xia ren	100
 挺像的	ting xiang de	100
+挺想的	ting xiang de	100
+挺香的	ting xiang de	100
 挺想看	ting xiang kan	100
 听小曲	ting xiao qu	100
 听小曲儿	ting xiao qu er	100
@@ -243422,6 +243550,7 @@ sort: by_weight
 同居法	tong ju fa	100
 同居各爨	tong ju ge cuan	100
 同居关系	tong ju guan xi	100
+同聚一堂	tong ju yi tang	100
 痛觉神经	tong jue shen jing	100
 童军团	tong jun tuan	100
 同考官	tong kao guan	100
@@ -243471,6 +243600,7 @@ sort: by_weight
 同乐同乐同乐	tong le tong le tong le	100
 捅了一刀	tong le yi dao	100
 童乐园	tong le yuan	100
+同乐者	tong le zhe	100
 通了自来水	tong le zi lai shui	100
 同类高校	tong lei gao xiao	100
 同类色	tong lei se	100
@@ -244096,6 +244226,7 @@ sort: by_weight
 同阵容	tong zhen rong	100
 同志传达了	tong zhi chuan da le	100
 统治地球	tong zhi di qiu	100
+同质多象	tong zhi duo xiang	100
 通志馆	tong zhi guan	100
 通知函	tong zhi han	100
 同志合道	tong zhi he dao	100
@@ -245288,6 +245419,7 @@ sort: by_weight
 突然感觉	tu ran gan jue	100
 突然高调	tu ran gao diao	100
 突然好想你	tu ran hao xiang ni	100
+突然很卡	tu ran hen ka	100
 突然滑落	tu ran hua luo	100
 突然加重	tu ran jia zhong	100
 突然见到	tu ran jian dao	100
@@ -252402,6 +252534,9 @@ sort: by_weight
 文德武功	wen de wu gong	100
 稳得一逼	wen de yi bi	100
 稳得一批	wen de yi pi	100
+问得着	wen de zhao	100
+问得着我	wen de zhao wo	100
+问得着我吗	wen de zhao wo ma	100
 稳得住	wen de zhu	100
 稳得住了	wen de zhu le	100
 稳地价	wen di jia	100
@@ -270875,6 +271010,7 @@ sort: by_weight
 笑得前仰后合	xiao de qian yang hou he	100
 笑得傻傻的	xiao de sha sha de	100
 小的时候	xiao de shi hou	100
+笑得太大声	xiao de tai da sheng	100
 笑得停不下来	xiao de ting bu xia lai	100
 笑得我	xiao de wo	100
 笑得我们	xiao de wo men	100
@@ -273326,6 +273462,7 @@ sort: by_weight
 小嘴里	xiao zui li	100
 小嘴蜗	xiao zui wo	100
 小作文	xiao zuo wen	100
+小作文啊	xiao zuo wen a	100
 小作文儿	xiao zuo wen er	100
 蟹阿金	xie a jin	100
 谢安琪	xie an qi	100
@@ -274037,6 +274174,7 @@ sort: by_weight
 解晓东	xie xiao dong	100
 写小说	xie xiao shuo	100
 邪笑着	xie xiao zhe	100
+写小作文啊	xie xiao zuo wen a	100
 谢谢陛下	xie xie bi xia	100
 写写博客	xie xie bo ke	100
 写写博客吧	xie xie bo ke ba	100
@@ -274516,7 +274654,6 @@ sort: by_weight
 新的发展模式	xin de fa zhan mo shi	100
 新的费用	xin de fei yong	100
 心得分享	xin de fen xiang	100
-心的感觉	xin de gan jue	100
 新的感觉	xin de gan jue	100
 心得感受	xin de gan shou	100
 心得感悟	xin de gan wu	100
@@ -274545,7 +274682,6 @@ sort: by_weight
 心得经验	xin de jing yan	100
 新的经营模式	xin de jing ying mo shi	100
 新的旧的	xin de jiu de	100
-心的距离	xin de ju li	100
 新的角色	xin de jue se	100
 新的可乐	xin de ke le	100
 新的快乐	xin de kuai le	100
@@ -274560,7 +274696,6 @@ sort: by_weight
 新的梦想	xin de meng xiang	100
 新的模式	xin de mo shi	100
 新的模样	xin de mu yang	100
-心的祈祷	xin de qi dao	100
 新的奇迹	xin de qi ji	100
 新的气象	xin de qi xiang	100
 新的商业模式	xin de shang ye mo shi	100
@@ -274867,6 +275002,7 @@ sort: by_weight
 新华网重庆	xin hua wang chong qing	100
 新花絮	xin hua xu	100
 新华学校	xin hua xue xiao	100
+新花样吗	xin hua yang ma	100
 新化镇	xin hua zhen	100
 新华中学	xin hua zhong xue	100
 心怀恶意	xin huai e yi	100
@@ -276194,7 +276330,6 @@ sort: by_weight
 心有不甘	xin you bu gan	100
 新友故知	xin you gu zhi	100
 新游记	xin you ji	100
-辛尤里	xin you li	100
 心有戚戚	xin you qi qi	100
 心有人民	xin you ren min	100
 心忧如焚	xin you ru fen	100
@@ -278553,6 +278688,7 @@ sort: by_weight
 雄鸡断尾	xiong ji duan wei	100
 熊家长	xiong jia zhang	100
 雄健步伐	xiong jian bu fa	100
+凶降喜讯	xiong jiang xi xun	100
 胸襟气度	xiong jin qi du	100
 熊经鸟伸	xiong jing niao shen	100
 熊据虎跱	xiong ju hu zhi	100
@@ -278944,6 +279080,7 @@ sort: by_weight
 休憩之地	xiu qi zhi di	100
 修桥补路无尸骸	xiu qiao bu lu wu shi hai	100
 绣球风	xiu qiu feng	100
+绣球荚蒾	xiu qiu jia mi	100
 绣球科	xiu qiu ke	100
 绣球属	xiu qiu shu	100
 修热水器	xiu re shui qi	100
@@ -281471,10 +281608,13 @@ sort: by_weight
 学习自觉性	xue xi zi jue xing	100
 雪下大	xue xia da	100
 雪下大了	xue xia da le	100
+雪下得	xue xia de	100
 雪下得大	xue xia de da	100
 雪下得大吗	xue xia de da ma	100
 雪下得大呀	xue xia de da ya	100
 雪下得好大	xue xia de hao da	100
+雪下得很大	xue xia de hen da	100
+雪下得很小	xue xia de hen xiao	100
 雪下的时候	xue xia de shi hou	100
 学相声	xue xiang sheng	100
 学校安保	xue xiao an bao	100
@@ -282450,6 +282590,7 @@ sort: by_weight
 寻明馆	xun ming guan	100
 循名课实	xun ming ke shi	100
 驯魔猎人	xun mo lie ren	100
+训模型	xun mo xing	100
 殉难人员	xun nan ren yuan	100
 逊尼派伊斯兰教	xun ni pai yi si lan jiao	100
 汛期地质灾害	xun qi di zhi zai hai	100
@@ -285830,6 +285971,8 @@ sort: by_weight
 要翻盘	yao fan pan	100
 要翻墙	yao fan qiang	100
 要翻天了	yao fan tian le	100
+要返校	yao fan xiao	100
+要返校了	yao fan xiao le	100
 要饭一样	yao fan yi yang	100
 要放大招了	yao fang da zhao le	100
 药方儿	yao fang er	100
@@ -290817,6 +290960,7 @@ sort: by_weight
 蚁集蜂攒	yi ji feng cuan	100
 一计害三贤	yi ji hai san xian	100
 以积极的态度	yi ji ji de tai du	100
+乙基己基三嗪酮	yi ji ji ji san qin tong	100
 一击击溃	yi ji ji kui	100
 一击即溃	yi ji ji kui	100
 一级甲	yi ji jia	100
@@ -291233,6 +291377,8 @@ sort: by_weight
 已经没法	yi jing mei fa	100
 已经没救了	yi jing mei jiu le	100
 已经没了	yi jing mei le	100
+已经没问题	yi jing mei wen ti	100
+已经没问题了	yi jing mei wen ti le	100
 已经没有人	yi jing mei you ren	100
 已经没有人敢	yi jing mei you ren gan	100
 已经没有人了	yi jing mei you ren le	100
@@ -291820,6 +291966,7 @@ sort: by_weight
 一类字	yi lei zi	100
 一冷一热	yi leng yi re	100
 伊利埃斯库	yi li ai si ku	100
+伊里安岛	yi li an dao	100
 已立案调查	yi li an diao cha	100
 伊利奥斯	yi li ao si	100
 以李报桃	yi li bao tao	100
@@ -292519,6 +292666,7 @@ sort: by_weight
 一脉斯文	yi mai si wen	100
 意满志得	yi man zhi de	100
 一毛多	yi mao duo	100
+一铆劲儿	yi mao jin er	100
 一毛七	yi mao qi	100
 一毛钱的关系	yi mao qian de guan xi	100
 一毛钱关系	yi mao qian guan xi	100
@@ -294110,7 +294258,7 @@ sort: by_weight
 一生幸福	yi sheng xing fu	100
 一眚掩大德	yi sheng yan da de	100
 一生一代	yi sheng yi dai	100
-一省一校	yi sheng yi jiao	100
+一省一校	yi sheng yi xiao	100
 医生远离我	yi sheng yuan li wo	100
 一生在内地	yi sheng zai nei di	100
 易生长	yi sheng zhang	100
@@ -294158,6 +294306,7 @@ sort: by_weight
 以示公平	yi shi gong ping	100
 一时糊涂	yi shi hu tu	100
 一时糊涂了	yi shi hu tu le	100
+意识恢复	yi shi hui fu	100
 议事记录	yi shi ji lu	100
 以时计算	yi shi ji suan	100
 一时间尽是	yi shi jian jin shi	100
@@ -296398,6 +296547,7 @@ sort: by_weight
 意志不坚	yi zhi bu jian	100
 意志不坚定	yi zhi bu jian ding	100
 一直不明白	yi zhi bu ming bai	100
+一直不停地	yi zhi bu ting de	100
 一直不愿意	yi zhi bu yuan yi	100
 一直藏在	yi zhi cang zai	100
 一直藏在心里	yi zhi cang zai xin li	100
@@ -297631,7 +297781,6 @@ sort: by_weight
 银行从业人员	yin hang cong ye ren yuan	100
 银行从业者	yin hang cong ye zhe	100
 银行从业资格	yin hang cong ye zi ge	100
-银行从业资格考试	yin hang cong ye zi ge kao shi	100
 银行从业资格证	yin hang cong ye zi ge zheng	100
 银行从业资格证书	yin hang cong ye zi ge zheng shu	100
 银行催收	yin hang cui shou	100
@@ -299083,6 +299232,7 @@ sort: by_weight
 音乐语言	yin yue yu yan	100
 音乐与艺术	yin yue yu yi shu	100
 音乐院	yin yue yuan	100
+音乐缘计划	yin yue yuan ji hua	100
 音乐院校	yin yue yuan xiao	100
 隐约约	yin yue yue	100
 音乐乐器	yin yue yue qi	100
@@ -301028,6 +301178,7 @@ sort: by_weight
 永远都会在	yong yuan dou hui zai	100
 永远都记得	yong yuan dou ji de	100
 永远都是你	yong yuan dou shi ni	100
+永远都要	yong yuan dou yao	100
 永远都在	yong yuan dou zai	100
 永远都长不大	yong yuan dou zhang bu da	100
 永远繁荣昌盛	yong yuan fan rong chang sheng	100
@@ -301570,6 +301721,7 @@ sort: by_weight
 有点蓝	you dian lan	100
 有点老火	you dian lao huo	100
 有点老了	you dian lao le	100
+有点累呢	you dian lei ne	100
 有点乱	you dian luan	100
 有点卵用	you dian luan yong	100
 有点绿	you dian lv	100
@@ -304122,6 +304274,7 @@ sort: by_weight
 有意思吧	you yi si ba	100
 有意思的	you yi si de	100
 有意思的东西	you yi si de dong xi	100
+有一丝丝	you yi si si	100
 友谊天长地久	you yi tian chang di jiu	100
 有一天我发现	you yi tian wo fa xian	100
 有一团	you yi tuan	100
@@ -307905,6 +308058,8 @@ sort: by_weight
 越来越骚	yue lai yue sao	100
 越来越骚了	yue lai yue sao le	100
 越来越少了	yue lai yue shao le	100
+越来越熟络	yue lai yue shou luo	100
+越来越熟络	yue lai yue shu luo	100
 越来越酸	yue lai yue suan	100
 越来越调皮	yue lai yue tiao pi	100
 越来越无聊了	yue lai yue wu liao le	100
@@ -307983,6 +308138,7 @@ sort: by_weight
 越南式	yue nan shi	100
 越南首都河内	yue nan shou du he nei	100
 越南文	yue nan wen	100
+越南之行	yue nan zhi xing	100
 越能知道	yue neng zhi dao	100
 约你出来	yue ni chu lai	100
 约你吗	yue ni ma	100
@@ -310576,6 +310732,8 @@ sort: by_weight
 赞赞新时代	zan zan xin shi dai	100
 攒着吧	zan zhe ba	100
 咱这届	zan zhe jie	100
+攒着一股劲	zan zhe yi gu jin	100
+攒着一股劲儿	zan zhe yi gu jin er	100
 赞助播出	zan zhu bo chu	100
 赞助商们	zan zhu shang men	100
 赞自己	zan zi ji	100
@@ -313535,6 +313693,7 @@ sort: by_weight
 涨得快	zhang de kuai	100
 张德兰	zhang de lan	100
 长得老	zhang de lao	100
+长得老气	zhang de lao qi	100
 涨得慢	zhang de man	100
 长得慢	zhang de man	100
 长得美吧	zhang de mei ba	100
@@ -316596,6 +316755,7 @@ sort: by_weight
 这么一件事儿	zhe me yi jian shi er	100
 这么一件事而已	zhe me yi jian shi er yi	100
 这么一来一回	zhe me yi lai yi hui	100
+这么一丝丝	zhe me yi si si	100
 这么一走	zhe me yi zou	100
 这么有把握	zhe me you ba wo	100
 这么悠闲	zhe me you xian	100
@@ -317897,6 +318057,7 @@ sort: by_weight
 真焦灼	zhen jiao zhuo	100
 真接地气	zhen jie di qi	100
 针芥相投	zhen jie xiang tou	100
+真金不怕红炉火	zhen jin bu pa hong lu huo	100
 真金不怕火来烧	zhen jin bu pa huo lai shao	100
 真金烈火	zhen jin lie huo	100
 震惊百里	zhen jing bai li	100
@@ -318410,6 +318571,7 @@ sort: by_weight
 真心话大冒险	zhen xin hua da mao xian	100
 贞心劲节	zhen xin jing jie	100
 真心觉得	zhen xin jue de	100
+真心塞	zhen xin sai	100
 真心实意地	zhen xin shi yi de	100
 真心实意地去	zhen xin shi yi de qu	100
 真新鲜	zhen xin xian	100
@@ -320000,6 +320162,8 @@ sort: by_weight
 整这么一出	zheng zhe me yi chu	100
 挣着钱	zheng zhe qian	100
 争着抢	zheng zhe qiang	100
+争着抢着	zheng zhe qiang zhe	100
+蒸着桑拿	zheng zhe sang na	100
 整这些	zheng zhe xie	100
 整这些没用的	zheng zhe xie mei yong de	100
 睁着眼睛睡觉	zheng zhe yan jing shui jiao	100
@@ -320138,7 +320302,6 @@ sort: by_weight
 郑州中牟	zheng zhou zhong mu	100
 征逐酒食	zheng zhu jiu shi	100
 正逐年上升	zheng zhu nian shang sheng	100
-郑传记	zheng zhuan ji	100
 整装待命	zheng zhuang dai ming	100
 症状的严重程度	zheng zhuang de yan zhong cheng du	100
 症状恶化	zheng zhuang e hua	100
@@ -321191,7 +321354,6 @@ sort: by_weight
 至高地位	zhi gao di wei	100
 至高进化	zhi gao jin hua	100
 志高空调	zhi gao kong tiao	100
-志高空调维修	zhi gao kong tiao wei xiu	100
 志高气扬	zhi gao qi yang	100
 知高识低	zhi gao shi di	100
 至高统治权	zhi gao tong zhi quan	100
@@ -329505,6 +329667,7 @@ sort: by_weight
 朱海舟	zhu hai zhou	100
 驻韩大使馆	zhu han da shi guan	100
 驻韩美军基地	zhu han mei jun ji di	100
+逐行分析	zhu hang fen xi	100
 株行距	zhu hang ju	100
 煮鹤焚琴	zhu he fen qin	100
 祝贺你	zhu he ni	100
@@ -329601,6 +329764,7 @@ sort: by_weight
 朱敬一	zhu jing yi	100
 诛九族	zhu jiu zu	100
 诛九族的大罪	zhu jiu zu de da zui	100
+逐句分析	zhu ju fen xi	100
 主剧情	zhu ju qing	100
 朱局长	zhu ju zhang	100
 猪圈里	zhu juan li	100
@@ -330724,6 +330888,7 @@ sort: by_weight
 猪撞树	zhu zhuang shu	100
 猪撞树上	zhu zhuang shu shang	100
 猪撞树上了	zhu zhuang shu shang le	100
+逐字分析	zhu zi fen xi	100
 铸字工	zhu zi gong	100
 竹子湖	zhu zi hu	100
 祝自己生日快乐	zhu zi ji sheng ri kuai le	100
@@ -331843,6 +332008,7 @@ sort: by_weight
 追了上去	zhui le shang qu	100
 坠楼事件	zhui lou shi jian	100
 坠落地球	zhui luo di qiu	100
+坠落凡尘	zhui luo fan chen	100
 坠落凡间	zhui luo fan jian	100
 坠落防护	zhui luo fang hu	100
 坠落了	zhui luo le	100
@@ -332862,7 +333028,6 @@ sort: by_weight
 自己够用就行	zi ji gou yong jiu xing	100
 自己鼓励自己	zi ji gu li zi ji	100
 自己还有	zi ji hai you	100
-自己和	zi ji he	100
 自己和解	zi ji he jie	100
 自己回家	zi ji hui jia	100
 自己回来	zi ji hui lai	100
